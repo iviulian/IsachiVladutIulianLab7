@@ -1,4 +1,4 @@
-namespace IsachiVlăduțIulianLab7;
+namespace IsachiVladutIulianLab7;
 
 public partial class AboutPage : ContentPage
 {

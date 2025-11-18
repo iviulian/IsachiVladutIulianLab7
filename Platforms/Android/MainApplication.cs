@@ -1,7 +1,7 @@
 ﻿using Android.App;
 using Android.Runtime;
 
-namespace IsachiVlăduțIulianLab7
+namespace IsachiVladutIulianLab7
 {
     [Application]
     public class MainApplication : MauiApplication

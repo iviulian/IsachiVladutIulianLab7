@@ -1,6 +1,6 @@
 ﻿using Foundation;
 
-namespace IsachiVlăduțIulianLab7
+namespace IsachiVladutIulianLab7
 {
     [Register("AppDelegate")]
     public class AppDelegate : MauiUIApplicationDelegate

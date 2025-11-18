@@ -1,7 +1,7 @@
 ﻿using ObjCRuntime;
 using UIKit;
 
-namespace IsachiVlăduțIulianLab7
+namespace IsachiVladutIulianLab7
 {
     public class Program
     {

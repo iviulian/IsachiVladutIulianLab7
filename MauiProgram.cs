@@ -1,6 +1,6 @@
 ﻿using Microsoft.Extensions.Logging;
 
-namespace IsachiVlăduțIulianLab7
+namespace IsachiVladutIulianLab7
 {
     public static class MauiProgram
     {
