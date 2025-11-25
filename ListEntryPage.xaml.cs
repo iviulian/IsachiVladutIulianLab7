@@ -1,4 +1,5 @@
 using IsachiVladutIulianLab7.Models;
+
 namespace IsachiVladutIulianLab7
 {
     public partial class ListEntryPage : ContentPage
